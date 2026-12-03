@@ -360,8 +360,8 @@ oos_active_site,uspto_abs,2006,37
 oos_active_site,uspto_abs,2007,41
 oos_active_site,uspto_abs,2008,26
 oos_active_site,uspto_abs,2009,26
-oos_active_site,uspto_abs,2010,33
-oos_active_site,uspto_abs,2011,21
+oos_active_site,uspto_abs,2010,34
+oos_active_site,uspto_abs,2011,20
 oos_active_site,uspto_abs,2012,15
 oos_active_site,uspto_abs,2013,26
 oos_active_site,uspto_abs,2014,23
@@ -3825,9 +3825,9 @@ oos_carbon_nanotube,uspto_abs,2015,502
 oos_carbon_nanotube,uspto_abs,2016,439
 oos_carbon_nanotube,uspto_abs,2017,472
 oos_carbon_nanotube,uspto_abs,2018,453
-oos_carbon_nanotube,uspto_abs,2019,418
+oos_carbon_nanotube,uspto_abs,2019,419
 oos_carbon_nanotube,uspto_abs,2020,392
-oos_carbon_nanotube,uspto_abs,2021,405
+oos_carbon_nanotube,uspto_abs,2021,404
 oos_carbon_nanotube,uspto_abs,2022,384
 oos_carbon_nanotube,uspto_abs,2023,328
 oos_carbon_nanotube,uspto_abs,2024,289
@@ -5401,9 +5401,9 @@ oos_common_interface,uspto_abs,2025,9
 oos_common_interface,uspto_abs,2026,2
 oos_communication_channel,uspto_abs,2000,272
 oos_communication_channel,uspto_abs,2001,367
-oos_communication_channel,uspto_abs,2002,325
+oos_communication_channel,uspto_abs,2002,326
 oos_communication_channel,uspto_abs,2003,288
-oos_communication_channel,uspto_abs,2004,390
+oos_communication_channel,uspto_abs,2004,389
 oos_communication_channel,uspto_abs,2005,398
 oos_communication_channel,uspto_abs,2006,406
 oos_communication_channel,uspto_abs,2007,435
@@ -6488,7 +6488,7 @@ oos_covariance_matrix,uspto_abs,2005,22
 oos_covariance_matrix,uspto_abs,2006,26
 oos_covariance_matrix,uspto_abs,2007,46
 oos_covariance_matrix,uspto_abs,2008,38
-oos_covariance_matrix,uspto_abs,2009,25
+oos_covariance_matrix,uspto_abs,2009,24
 oos_covariance_matrix,uspto_abs,2010,40
 oos_covariance_matrix,uspto_abs,2011,35
 oos_covariance_matrix,uspto_abs,2012,44
@@ -6804,8 +6804,8 @@ oos_cyclic_compound,uspto_abs,2024,31
 oos_cyclic_compound,uspto_abs,2025,33
 oos_cyclic_compound,uspto_abs,2026,6
 oos_cyclic_olefin_copolymer,uspto_abs,2000,80
-oos_cyclic_olefin_copolymer,uspto_abs,2001,97
-oos_cyclic_olefin_copolymer,uspto_abs,2002,77
+oos_cyclic_olefin_copolymer,uspto_abs,2001,98
+oos_cyclic_olefin_copolymer,uspto_abs,2002,76
 oos_cyclic_olefin_copolymer,uspto_abs,2003,83
 oos_cyclic_olefin_copolymer,uspto_abs,2004,80
 oos_cyclic_olefin_copolymer,uspto_abs,2005,90
@@ -8143,8 +8143,8 @@ oos_digital_image_processing,uspto_abs,2013,2545
 oos_digital_image_processing,uspto_abs,2014,2412
 oos_digital_image_processing,uspto_abs,2015,2603
 oos_digital_image_processing,uspto_abs,2016,2543
-oos_digital_image_processing,uspto_abs,2017,2572
-oos_digital_image_processing,uspto_abs,2018,2579
+oos_digital_image_processing,uspto_abs,2017,2571
+oos_digital_image_processing,uspto_abs,2018,2580
 oos_digital_image_processing,uspto_abs,2019,2712
 oos_digital_image_processing,uspto_abs,2020,2607
 oos_digital_image_processing,uspto_abs,2021,2524
@@ -10045,7 +10045,7 @@ oos_electrochromic_device,uspto_abs,2025,20
 oos_electrochromic_device,uspto_abs,2026,5
 oos_electromagnetic_interference,uspto_abs,2000,31
 oos_electromagnetic_interference,uspto_abs,2001,41
-oos_electromagnetic_interference,uspto_abs,2002,61
+oos_electromagnetic_interference,uspto_abs,2002,62
 oos_electromagnetic_interference,uspto_abs,2003,47
 oos_electromagnetic_interference,uspto_abs,2004,54
 oos_electromagnetic_interference,uspto_abs,2005,53
@@ -10188,7 +10188,7 @@ oos_electronic_paper,uspto_abs,2006,80
 oos_electronic_paper,uspto_abs,2007,71
 oos_electronic_paper,uspto_abs,2008,98
 oos_electronic_paper,uspto_abs,2009,97
-oos_electronic_paper,uspto_abs,2010,115
+oos_electronic_paper,uspto_abs,2010,116
 oos_electronic_paper,uspto_abs,2011,126
 oos_electronic_paper,uspto_abs,2012,70
 oos_electronic_paper,uspto_abs,2013,71
@@ -10969,8 +10969,8 @@ oos_estimation_theory,uspto_abs,2004,89
 oos_estimation_theory,uspto_abs,2005,108
 oos_estimation_theory,uspto_abs,2006,102
 oos_estimation_theory,uspto_abs,2007,94
-oos_estimation_theory,uspto_abs,2008,83
-oos_estimation_theory,uspto_abs,2009,85
+oos_estimation_theory,uspto_abs,2008,84
+oos_estimation_theory,uspto_abs,2009,84
 oos_estimation_theory,uspto_abs,2010,97
 oos_estimation_theory,uspto_abs,2011,78
 oos_estimation_theory,uspto_abs,2012,78
@@ -12258,7 +12258,7 @@ oos_fischer_indole_synthesis,uspto_abs,2024,5
 oos_fischer_indole_synthesis,uspto_abs,2025,4
 oos_fischer_indole_synthesis,uspto_abs,2026,3
 oos_flash_memory,uspto_abs,2000,26
-oos_flash_memory,uspto_abs,2001,26
+oos_flash_memory,uspto_abs,2001,25
 oos_flash_memory,uspto_abs,2002,43
 oos_flash_memory,uspto_abs,2003,40
 oos_flash_memory,uspto_abs,2004,66
@@ -16070,7 +16070,7 @@ oos_input_device,uspto_abs,2002,100
 oos_input_device,uspto_abs,2003,114
 oos_input_device,uspto_abs,2004,123
 oos_input_device,uspto_abs,2005,122
-oos_input_device,uspto_abs,2006,133
+oos_input_device,uspto_abs,2006,134
 oos_input_device,uspto_abs,2007,113
 oos_input_device,uspto_abs,2008,124
 oos_input_device,uspto_abs,2009,116
@@ -16570,8 +16570,8 @@ oos_ionic_liquid,uspto_abs,2016,163
 oos_ionic_liquid,uspto_abs,2017,199
 oos_ionic_liquid,uspto_abs,2018,173
 oos_ionic_liquid,uspto_abs,2019,190
-oos_ionic_liquid,uspto_abs,2020,136
-oos_ionic_liquid,uspto_abs,2021,171
+oos_ionic_liquid,uspto_abs,2020,135
+oos_ionic_liquid,uspto_abs,2021,172
 oos_ionic_liquid,uspto_abs,2022,163
 oos_ionic_liquid,uspto_abs,2023,135
 oos_ionic_liquid,uspto_abs,2024,109
@@ -17255,7 +17255,7 @@ oos_laser_cutting,uspto_abs,2026,4
 oos_laser_diode,uspto_abs,2000,630
 oos_laser_diode,uspto_abs,2001,930
 oos_laser_diode,uspto_abs,2002,886
-oos_laser_diode,uspto_abs,2003,853
+oos_laser_diode,uspto_abs,2003,854
 oos_laser_diode,uspto_abs,2004,780
 oos_laser_diode,uspto_abs,2005,773
 oos_laser_diode,uspto_abs,2006,756
@@ -18254,10 +18254,10 @@ oos_local_interconnect_network,uspto_abs,2026,7
 oos_locationbased_service,uspto_abs,2000,56
 oos_locationbased_service,uspto_abs,2001,130
 oos_locationbased_service,uspto_abs,2002,140
-oos_locationbased_service,uspto_abs,2003,160
+oos_locationbased_service,uspto_abs,2003,159
 oos_locationbased_service,uspto_abs,2004,177
 oos_locationbased_service,uspto_abs,2005,217
-oos_locationbased_service,uspto_abs,2006,281
+oos_locationbased_service,uspto_abs,2006,282
 oos_locationbased_service,uspto_abs,2007,290
 oos_locationbased_service,uspto_abs,2008,348
 oos_locationbased_service,uspto_abs,2009,347
@@ -18883,7 +18883,7 @@ oos_mass_spectrometry,uspto_abs,2007,230
 oos_mass_spectrometry,uspto_abs,2008,186
 oos_mass_spectrometry,uspto_abs,2009,188
 oos_mass_spectrometry,uspto_abs,2010,219
-oos_mass_spectrometry,uspto_abs,2011,278
+oos_mass_spectrometry,uspto_abs,2011,277
 oos_mass_spectrometry,uspto_abs,2012,253
 oos_mass_spectrometry,uspto_abs,2013,269
 oos_mass_spectrometry,uspto_abs,2014,293
@@ -20617,8 +20617,8 @@ oos_motion_estimation,uspto_abs,2013,89
 oos_motion_estimation,uspto_abs,2014,82
 oos_motion_estimation,uspto_abs,2015,94
 oos_motion_estimation,uspto_abs,2016,86
-oos_motion_estimation,uspto_abs,2017,68
-oos_motion_estimation,uspto_abs,2018,63
+oos_motion_estimation,uspto_abs,2017,67
+oos_motion_estimation,uspto_abs,2018,64
 oos_motion_estimation,uspto_abs,2019,69
 oos_motion_estimation,uspto_abs,2020,62
 oos_motion_estimation,uspto_abs,2021,74
@@ -20772,7 +20772,7 @@ oos_multicore_processor,uspto_abs,2006,75
 oos_multicore_processor,uspto_abs,2007,101
 oos_multicore_processor,uspto_abs,2008,128
 oos_multicore_processor,uspto_abs,2009,175
-oos_multicore_processor,uspto_abs,2010,152
+oos_multicore_processor,uspto_abs,2010,153
 oos_multicore_processor,uspto_abs,2011,172
 oos_multicore_processor,uspto_abs,2012,249
 oos_multicore_processor,uspto_abs,2013,262
@@ -21402,8 +21402,8 @@ oos_neural_network,uspto_abs,2015,347
 oos_neural_network,uspto_abs,2016,801
 oos_neural_network,uspto_abs,2017,1499
 oos_neural_network,uspto_abs,2018,2639
-oos_neural_network,uspto_abs,2019,3888
-oos_neural_network,uspto_abs,2020,4261
+oos_neural_network,uspto_abs,2019,3887
+oos_neural_network,uspto_abs,2020,4262
 oos_neural_network,uspto_abs,2021,4572
 oos_neural_network,uspto_abs,2022,4283
 oos_neural_network,uspto_abs,2023,4097
@@ -21738,7 +21738,7 @@ oos_object_detection,uspto_abs,2000,34
 oos_object_detection,uspto_abs,2001,43
 oos_object_detection,uspto_abs,2002,63
 oos_object_detection,uspto_abs,2003,61
-oos_object_detection,uspto_abs,2004,86
+oos_object_detection,uspto_abs,2004,85
 oos_object_detection,uspto_abs,2005,85
 oos_object_detection,uspto_abs,2006,69
 oos_object_detection,uspto_abs,2007,108
@@ -22318,9 +22318,9 @@ oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2013,222
 oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2014,285
 oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2015,354
 oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2016,324
-oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2017,308
+oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2017,309
 oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2018,237
-oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2019,266
+oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2019,265
 oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2020,240
 oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2021,182
 oos_orthogonal_frequencydivision_multiplexing,uspto_abs,2022,200
@@ -23556,7 +23556,7 @@ oos_physical_vapor_deposition,uspto_abs,2009,372
 oos_physical_vapor_deposition,uspto_abs,2010,397
 oos_physical_vapor_deposition,uspto_abs,2011,437
 oos_physical_vapor_deposition,uspto_abs,2012,396
-oos_physical_vapor_deposition,uspto_abs,2013,371
+oos_physical_vapor_deposition,uspto_abs,2013,372
 oos_physical_vapor_deposition,uspto_abs,2014,383
 oos_physical_vapor_deposition,uspto_abs,2015,352
 oos_physical_vapor_deposition,uspto_abs,2016,370
@@ -23968,7 +23968,7 @@ oos_polyclonal_antibodies,uspto_abs,2016,14
 oos_polyclonal_antibodies,uspto_abs,2017,13
 oos_polyclonal_antibodies,uspto_abs,2018,11
 oos_polyclonal_antibodies,uspto_abs,2019,13
-oos_polyclonal_antibodies,uspto_abs,2020,15
+oos_polyclonal_antibodies,uspto_abs,2020,16
 oos_polyclonal_antibodies,uspto_abs,2021,19
 oos_polyclonal_antibodies,uspto_abs,2022,10
 oos_polyclonal_antibodies,uspto_abs,2023,10
@@ -24495,7 +24495,7 @@ oos_portable_media_player,uspto_abs,2003,14
 oos_portable_media_player,uspto_abs,2004,24
 oos_portable_media_player,uspto_abs,2005,78
 oos_portable_media_player,uspto_abs,2006,118
-oos_portable_media_player,uspto_abs,2007,81
+oos_portable_media_player,uspto_abs,2007,80
 oos_portable_media_player,uspto_abs,2008,90
 oos_portable_media_player,uspto_abs,2009,56
 oos_portable_media_player,uspto_abs,2010,51
@@ -25813,7 +25813,7 @@ oos_qi_standard,uspto_abs,2025,92
 oos_qi_standard,uspto_abs,2026,19
 oos_quadrupole_mass_analyzer,uspto_abs,2000,10
 oos_quadrupole_mass_analyzer,uspto_abs,2001,12
-oos_quadrupole_mass_analyzer,uspto_abs,2002,8
+oos_quadrupole_mass_analyzer,uspto_abs,2002,7
 oos_quadrupole_mass_analyzer,uspto_abs,2003,7
 oos_quadrupole_mass_analyzer,uspto_abs,2004,6
 oos_quadrupole_mass_analyzer,uspto_abs,2005,5
@@ -26170,7 +26170,7 @@ oos_rapid_prototyping,uspto_abs,2004,35
 oos_rapid_prototyping,uspto_abs,2005,37
 oos_rapid_prototyping,uspto_abs,2006,24
 oos_rapid_prototyping,uspto_abs,2007,20
-oos_rapid_prototyping,uspto_abs,2008,25
+oos_rapid_prototyping,uspto_abs,2008,26
 oos_rapid_prototyping,uspto_abs,2009,25
 oos_rapid_prototyping,uspto_abs,2010,27
 oos_rapid_prototyping,uspto_abs,2011,22
@@ -27371,7 +27371,7 @@ oos_semiconductor_device,uspto_abs,2017,853
 oos_semiconductor_device,uspto_abs,2018,842
 oos_semiconductor_device,uspto_abs,2019,949
 oos_semiconductor_device,uspto_abs,2020,946
-oos_semiconductor_device,uspto_abs,2021,956
+oos_semiconductor_device,uspto_abs,2021,957
 oos_semiconductor_device,uspto_abs,2022,1149
 oos_semiconductor_device,uspto_abs,2023,1167
 oos_semiconductor_device,uspto_abs,2024,1369
@@ -28172,8 +28172,8 @@ oos_singledomain_antibody,uspto_abs,2008,65
 oos_singledomain_antibody,uspto_abs,2009,81
 oos_singledomain_antibody,uspto_abs,2010,59
 oos_singledomain_antibody,uspto_abs,2011,78
-oos_singledomain_antibody,uspto_abs,2012,83
-oos_singledomain_antibody,uspto_abs,2013,100
+oos_singledomain_antibody,uspto_abs,2012,84
+oos_singledomain_antibody,uspto_abs,2013,99
 oos_singledomain_antibody,uspto_abs,2014,87
 oos_singledomain_antibody,uspto_abs,2015,109
 oos_singledomain_antibody,uspto_abs,2016,133
@@ -30095,8 +30095,8 @@ oos_superresolution_imaging,uspto_abs,2014,98
 oos_superresolution_imaging,uspto_abs,2015,57
 oos_superresolution_imaging,uspto_abs,2016,56
 oos_superresolution_imaging,uspto_abs,2017,60
-oos_superresolution_imaging,uspto_abs,2018,82
-oos_superresolution_imaging,uspto_abs,2019,85
+oos_superresolution_imaging,uspto_abs,2018,83
+oos_superresolution_imaging,uspto_abs,2019,84
 oos_superresolution_imaging,uspto_abs,2020,102
 oos_superresolution_imaging,uspto_abs,2021,110
 oos_superresolution_imaging,uspto_abs,2022,141
@@ -30934,7 +30934,7 @@ oos_text_messaging,uspto_abs,2016,192
 oos_text_messaging,uspto_abs,2017,187
 oos_text_messaging,uspto_abs,2018,165
 oos_text_messaging,uspto_abs,2019,165
-oos_text_messaging,uspto_abs,2020,182
+oos_text_messaging,uspto_abs,2020,183
 oos_text_messaging,uspto_abs,2021,137
 oos_text_messaging,uspto_abs,2022,130
 oos_text_messaging,uspto_abs,2023,129
@@ -31240,10 +31240,10 @@ oos_thermogravimetric_analysis,uspto_abs,2025,10
 oos_thermogravimetric_analysis,uspto_abs,2026,1
 oos_thermometer,uspto_abs,2000,327
 oos_thermometer,uspto_abs,2001,406
-oos_thermometer,uspto_abs,2002,438
+oos_thermometer,uspto_abs,2002,437
 oos_thermometer,uspto_abs,2003,444
 oos_thermometer,uspto_abs,2004,547
-oos_thermometer,uspto_abs,2005,581
+oos_thermometer,uspto_abs,2005,582
 oos_thermometer,uspto_abs,2006,593
 oos_thermometer,uspto_abs,2007,576
 oos_thermometer,uspto_abs,2008,588
@@ -31403,7 +31403,7 @@ oos_thinfilm_transistor,uspto_abs,2026,7
 oos_thinfilmtransistor_liquidcrystal_display,uspto_abs,2000,249
 oos_thinfilmtransistor_liquidcrystal_display,uspto_abs,2001,350
 oos_thinfilmtransistor_liquidcrystal_display,uspto_abs,2002,406
-oos_thinfilmtransistor_liquidcrystal_display,uspto_abs,2003,527
+oos_thinfilmtransistor_liquidcrystal_display,uspto_abs,2003,526
 oos_thinfilmtransistor_liquidcrystal_display,uspto_abs,2004,728
 oos_thinfilmtransistor_liquidcrystal_display,uspto_abs,2005,754
 oos_thinfilmtransistor_liquidcrystal_display,uspto_abs,2006,827
@@ -31769,8 +31769,8 @@ oos_toner_cartridge,uspto_abs,2014,98
 oos_toner_cartridge,uspto_abs,2015,92
 oos_toner_cartridge,uspto_abs,2016,102
 oos_toner_cartridge,uspto_abs,2017,94
-oos_toner_cartridge,uspto_abs,2018,96
-oos_toner_cartridge,uspto_abs,2019,105
+oos_toner_cartridge,uspto_abs,2018,97
+oos_toner_cartridge,uspto_abs,2019,104
 oos_toner_cartridge,uspto_abs,2020,120
 oos_toner_cartridge,uspto_abs,2021,101
 oos_toner_cartridge,uspto_abs,2022,86
@@ -33040,8 +33040,8 @@ oos_user_interface,uspto_abs,2016,7082
 oos_user_interface,uspto_abs,2017,6764
 oos_user_interface,uspto_abs,2018,7241
 oos_user_interface,uspto_abs,2019,7742
-oos_user_interface,uspto_abs,2020,7508
-oos_user_interface,uspto_abs,2021,8190
+oos_user_interface,uspto_abs,2020,7507
+oos_user_interface,uspto_abs,2021,8191
 oos_user_interface,uspto_abs,2022,8466
 oos_user_interface,uspto_abs,2023,8190
 oos_user_interface,uspto_abs,2024,7691
@@ -33685,7 +33685,7 @@ oos_virtual_reality,uspto_abs,2013,233
 oos_virtual_reality,uspto_abs,2014,306
 oos_virtual_reality,uspto_abs,2015,637
 oos_virtual_reality,uspto_abs,2016,914
-oos_virtual_reality,uspto_abs,2017,1136
+oos_virtual_reality,uspto_abs,2017,1135
 oos_virtual_reality,uspto_abs,2018,1119
 oos_virtual_reality,uspto_abs,2019,1306
 oos_virtual_reality,uspto_abs,2020,926
@@ -33810,7 +33810,7 @@ oos_vlc_media_player,uspto_abs,2003,83
 oos_vlc_media_player,uspto_abs,2004,111
 oos_vlc_media_player,uspto_abs,2005,189
 oos_vlc_media_player,uspto_abs,2006,272
-oos_vlc_media_player,uspto_abs,2007,271
+oos_vlc_media_player,uspto_abs,2007,270
 oos_vlc_media_player,uspto_abs,2008,257
 oos_vlc_media_player,uspto_abs,2009,218
 oos_vlc_media_player,uspto_abs,2010,194

@@ -8,6 +8,7 @@ adv_packaging,arxiv,2026,2007,2026,200,575.13,1.607
 adv_packaging,edgar_10k,,2002,2026,65,9897.97,0.585
 adv_packaging,pubmed,2024,2004,2026,94,56.7,1.412
 adv_packaging,uspto,2020,2002,2026,70,600.6,1.164
+adv_packaging,uspto_abs,2017,2002,2026,60,1204.21,0.959
 autonomous_cars,arxiv,2016,2016,2026,2276,6544.99,-0.252
 autonomous_cars,edgar_10k,2018,2016,2026,175,26648.39,-0.028
 autonomous_cars,pubmed,2017,2015,2026,698,421.0,0.257
@@ -17,6 +18,7 @@ battery_next,arxiv,,2005,2026,82,235.8,0.117
 battery_next,edgar_10k,,2005,2026,26,3959.19,-0.116
 battery_next,pubmed,2014,2013,2026,800,482.52,0.361
 battery_next,uspto,2013,2003,2026,149,1278.42,0.373
+battery_next,uspto_abs,2011,2006,2026,70,1404.92,0.079
 bispecific_antibody,clinicaltrials,2023,2002,2026,184,4557.73,0.694
 bispecific_antibody,edgar_10k,2019,2014,2026,110,16750.42,0.164
 bispecific_antibody,pubmed,2013,2002,2026,1613,972.88,1.385
@@ -26,6 +28,7 @@ cfdna_mrd,clinicaltrials,2015,2002,2026,563,13945.65,0.296
 cfdna_mrd,edgar_10k,2017,2008,2026,75,11420.74,-0.055
 cfdna_mrd,pubmed,2016,2002,2026,5823,3512.14,0.63
 cfdna_mrd,uspto,2020,2014,2026,18,154.44,0.15
+cfdna_mrd,uspto_abs,2017,2012,2026,20,401.4,0.385
 cloud_computing,arxiv,2011,2010,2026,389,1118.63,-0.354
 cloud_computing,edgar_10k,2011,2011,2026,1528,232678.54,0.246
 cloud_computing,pubmed,2012,2010,2026,264,159.23,-0.364
@@ -140,6 +143,7 @@ extracellular_vesicles,clinicaltrials,,2012,2026,90,2229.32,0.757
 extracellular_vesicles,edgar_10k,,2014,2026,9,1370.49,-0.082
 extracellular_vesicles,pubmed,2013,2014,2026,7954,4797.45,0.5
 extracellular_vesicles,uspto,2019,2015,2026,37,317.46,0.266
+extracellular_vesicles,uspto_abs,2018,2015,2026,18,361.26,-0.009
 fingerprint_sensor,arxiv,,2003,2026,0,0.0,-1.0
 fingerprint_sensor,edgar_10k,,2002,2026,3,456.83,-0.579
 fingerprint_sensor,pubmed,,2005,2026,3,1.81,-0.288
@@ -189,6 +193,7 @@ ntn_d2d,arxiv,2024,2005,2026,179,514.74,0.703
 ntn_d2d,edgar_10k,,2009,2026,14,2131.87,6.852
 ntn_d2d,pubmed,,2002,2026,2,1.21,0.899
 ntn_d2d,uspto,2022,2014,2026,32,274.56,0.319
+ntn_d2d,uspto_abs,2021,2019,2026,36,722.53,0.443
 oled_display,arxiv,,2002,2026,187,537.75,0.078
 oled_display,edgar_10k,,2002,2026,24,3654.64,-0.374
 oled_display,pubmed,,2003,2026,339,204.47,0.166
@@ -203,10 +208,12 @@ photonics_cpo,arxiv,2014,2008,2026,392,1127.26,-0.037
 photonics_cpo,edgar_10k,,2002,2026,32,4872.85,0.436
 photonics_cpo,pubmed,2014,2005,2026,259,156.22,0.236
 photonics_cpo,uspto,2018,2002,2026,41,351.78,0.442
+photonics_cpo,uspto_abs,2018,2002,2026,48,963.37,0.769
 protein_degradation,clinicaltrials,,2002,2026,14,346.78,3.555
 protein_degradation,edgar_10k,,2017,2026,16,2436.42,-0.103
 protein_degradation,pubmed,2018,2005,2026,1424,858.88,1.16
 protein_degradation,uspto,,2013,2026,8,68.64,0.394
+protein_degradation,uspto_abs,2023,2011,2026,5,100.35,0.063
 rfid,arxiv,,2006,2026,56,161.04,0.291
 rfid,edgar_10k,2005,2002,2026,54,8222.93,-0.252
 rfid,pubmed,2006,2004,2026,161,97.11,0.092
@@ -261,6 +268,7 @@ wifi7_mlo,arxiv,,2018,2026,12,34.51,-0.4
 wifi7_mlo,edgar_10k,,2010,2026,14,2131.87,2.926
 wifi7_mlo,pubmed,,2002,2026,2,1.21,0.899
 wifi7_mlo,uspto,2022,2012,2026,35,300.3,0.109
+wifi7_mlo,uspto_abs,2021,2012,2026,73,1465.13,1.285
 wireless_charging,arxiv,,2014,2026,11,31.63,-0.267
 wireless_charging,edgar_10k,,2011,2026,18,2740.98,-0.192
 wireless_charging,pubmed,,2009,2026,28,16.89,0.063
