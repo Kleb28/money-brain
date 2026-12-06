@@ -1,11 +1,11 @@
 # 8-K Brief ledger
 
-Updated 2026-12-05 by agent8k/ledger.py. Do not edit by hand.
+Updated 2026-12-06 by agent8k/ledger.py. Do not edit by hand.
 
 - Network: eip155:8453 · price $0.03/call · receive address 0x928980543D761ceb65600Aea70Cbd6D865c9b9Bc
-- Budget $10.00 · revenue (paid calls × price) $0.09 · model cost (estimated from tokens) $0.0003
-- External revenue (excludes 2 owner calls) $0.06 · verdict test: external revenue ≥ model cost → pass
-- Survival balance $10.09 · on-chain USDC $0.16
+- Budget $10.00 · revenue (paid calls × price) $0.12 · model cost (estimated from tokens) $0.0003
+- External revenue (excludes 2 owner calls) $0.09 · verdict test: external revenue ≥ model cost → pass
+- Survival balance $10.12 · on-chain USDC $0.20
 - Status: alive
 
 | date | free calls | paid calls | new summaries | cache hits | errors | revenue $ | model cost $ | survival $ |
@@ -13,10 +13,11 @@ Updated 2026-12-05 by agent8k/ledger.py. Do not edit by hand.
 | 2026-11-19 | 8 | 1 | 1 | 0 | 5 | 0.03 | 0.0003 | 10.03 |
 | 2026-11-20 | 1 | 1 | 0 | 1 | 1 | 0.03 | 0.0000 | 10.06 |
 | 2026-12-01 | 0 | 1 | 0 | 1 | 0 | 0.03 | 0.0000 | 10.09 |
+| 2026-12-06 | 0 | 1 | 0 | 1 | 0 | 0.03 | 0.0000 | 10.12 |
 
-- Buyers (settlements recorded by wallet: 2): external wallets 2 · external wallets with more than one purchase 0
+- Buyers (settlements recorded by wallet: 3): external wallets 2 · external wallets with more than one purchase 1
 
 | wallet | owner | paid calls | revenue $ | first | last | products |
 |---|---|---|---|---|---|---|
+| 0xeda6e1203f26d0e68a0d57c10317ae03a093d776 |  | 2 | 0.060 | 2026-12-01T00:50Z | 2026-12-06T00:10Z | summary |
 | 0xc9c7b38c0942914fc8ea12063bc92dcd3b581670 |  | 1 | 0.030 | 2026-11-20T06:02Z | 2026-11-20T06:02Z | summary |
-| 0xeda6e1203f26d0e68a0d57c10317ae03a093d776 |  | 1 | 0.030 | 2026-12-01T00:50Z | 2026-12-01T00:50Z | summary |
