@@ -1,4 +1,4 @@
-# Validation report (2026-12-03)
+# Validation report (2026-12-07)
 
 Rule G: window 2y, +50%, 2 consecutive, min_count 30. lead = ec_year - signal_year (positive = detector led the earnings-call breakthrough).
 
