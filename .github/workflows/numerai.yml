@@ -11,8 +11,8 @@ on:
         description: "1 = also train base + money-brain features (Sim G)"
         required: false
         default: "0"
-  schedule:
-    - cron: "0 20 * * 6"   # Saturday 20:00 UTC, after the weekend round opens (18:00 UTC)
+  # Weekly schedule (Sat 20:00 UTC) removed 2026-12-08: Numerai track ended.
+  # To resume, restore:  schedule: [ { cron: "0 20 * * 6" } ]
 
 permissions:
   contents: write
